@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>项目分工｜法国翡翠饰品项目</title>
+  <style>
+    :root {
+      --jade: #0f6b4f;
+      --jade-dark: #0b3d31;
+      --ink: #1d2422;
+      --muted: #66736f;
+      --line: #dfe6e2;
+      --paper: #fbfaf6;
+      --white: #ffffff;
+      --shadow: 0 18px 45px rgba(16, 38, 31, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--jade); }
+    .hero {
+      min-height: 42vh;
+      display: grid;
+      align-items: end;
+      background:
+        linear-gradient(90deg, rgba(8, 34, 28, 0.92), rgba(8, 34, 28, 0.38)),
+        url("assets/jade-hero.png") center right / cover no-repeat;
+      color: var(--white);
+    }
+    .topbar { position: sticky; top: 0; z-index: 8; background: rgba(251,250,246,.96); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+    .topbar .wrap { display:flex; align-items:center; justify-content:space-between; gap:14px; min-height:48px; padding:8px 0; }
+    .topbar a { display:inline-flex; align-items:center; min-height:34px; padding:6px 10px; border:1px solid #cbdad4; border-radius:999px; background:var(--white); color:var(--jade-dark); text-decoration:none; font-size:14px; font-weight:800; }
+    .topbar-title { overflow:hidden; color:var(--muted); font-size:13px; font-weight:700; text-align:right; text-overflow:ellipsis; white-space:nowrap; }
+    .wrap { width: min(980px, calc(100% - 28px)); margin: 0 auto; }
+    .hero .wrap { padding: 72px 0 36px; }
+    h1 { margin: 0; font-size: clamp(34px, 9vw, 64px); line-height: 1.05; }
+    .lead { margin: 16px 0 0; color: rgba(255,255,255,.86); font-size: 18px; }
+    main { padding: 34px 0 64px; }
+    section { padding: 26px 0; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    h2 { margin: 0 0 16px; color: var(--jade-dark); font-size: 28px; line-height: 1.2; }
+    h3 { margin: 0 0 12px; color: var(--jade-dark); font-size: 22px; }
+    p { margin: 0 0 14px; }
+    .grid { display: grid; gap: 18px; }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+      padding: 20px;
+    }
+    .role-list { display: grid; gap: 10px; margin-top: 14px; }
+    .role-item {
+      display: grid;
+      gap: 4px;
+      padding: 13px 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfdfb;
+    }
+    .role-title { color: var(--jade-dark); font-weight: 800; }
+    .role-desc { color: var(--muted); font-size: 14px; }
+    .check-list { display: grid; gap: 12px; }
+    .check-item {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+    }
+    .check-item strong { color: var(--jade-dark); display: block; margin-bottom: 6px; }
+    footer { background: var(--jade-dark); color: rgba(255,255,255,.8); padding: 24px 0; font-size: 14px; }
+    @media (min-width: 820px) {
+      .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .hero { min-height: 48vh; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap">
+      <a href="index.html">返回项目主页</a>
+      <div class="topbar-title">分工</div>
+    </div>
+  </div>
+  <header class="hero">
+    <div class="wrap">
+      <h1>项目分工</h1>
+      <p class="lead">项目初期采用双人分工：姐姐负责产品、供应链、品质和交付；我负责市场、渠道、研究和网站。</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+      <section>
+      <h2>双方分工</h2>
+      <div class="grid two">
+        <article class="card">
+          <h3>姐姐负责</h3>
+          <div class="role-list">
+            <div class="role-item"><div class="role-title">选品</div><div class="role-desc">判断适合启动期测试的材质、款式和价格带。</div></div>
+            <div class="role-item"><div class="role-title">采购与包装</div><div class="role-desc">确认货源、进货价格、补货周期，同时注意包装采购。</div></div>
+            <div class="role-item"><div class="role-title">品质把控</div><div class="role-desc">检查实物质感、颜色、瑕疵、尺寸和图文一致性。</div></div>
+            <div class="role-item"><div class="role-title">证书与检测</div><div class="role-desc">确认翡翠证书、材质说明和必要检测文件；直接接触皮肤的饰品需确认无镍、无铅、无镉或符合欧盟REACH限制。</div></div>
+            <div class="role-item"><div class="role-title">国内发货流程</div><div class="role-desc">负责包装、防损、发货、物流追踪和发货记录。</div></div>
+            <div class="role-item"><div class="role-title">确认好售后服务</div><div class="role-desc">注意和供应商处理好退换货、运损</div></div>
+          </div>
+        </article>
+        <article class="card">
+          <h3>我负责</h3>
+          <div class="role-list">
+            <div class="role-item"><div class="role-title">产品调研</div><div class="role-desc">研究价格区间、热销款式、客户需求和上架优先级。</div></div>
+            <div class="role-item"><div class="role-title">法国华人市场调研</div><div class="role-desc">分析目标客户、消费习惯、节日场景和渠道偏好。</div></div>
+            <div class="role-item"><div class="role-title">竞品分析</div><div class="role-desc">跟踪法国本地平台、Joybuy、独立站、社媒和华人私域卖家。</div></div>
+            <div class="role-item"><div class="role-title">物流和税务研究</div><div class="role-desc">梳理TVA、微型企业、发票、运费、退换货和税务合规要求。</div></div>
+            <div class="role-item"><div class="role-title">网站搭建</div><div class="role-desc">负责Shopify/独立站搭建、产品页、关键词、运费和FAQ。</div></div>
+          </div>
+        </article>
+      </div>
+    </section>
+	
+    <section>
+      <h2>第一阶段规划</h2>
+      <div class="grid three">
+        <article class="card">
+          <h3>不做实体店</h3>
+          <p>先通过独立站、微信、小红书、抖音和Instagram测试市场，用较低成本验证需求。</p>
+        </article>
+        <article class="card">
+          <h3>测试产品和价格</h3>
+          <p>用玉髓耳饰/手链和翡翠小件测试热销款式、价格区间和客户反馈。</p>
+        </article>
+        <article class="card">
+          <h3>再考虑扩大</h3>
+          <p>等有稳定订单和客户反馈后，再考虑扩大库存、注册公司和品牌化运营。</p>
+        </article>
+      </div>
+    </section>
+
+
+
+    <section>
+      <h2>启动期重点确认</h2>
+      <div class="check-list">
+        <div class="check-item"><strong>谁是目标客户</strong>看谁咨询最多、下单最快、退货最少、复购和推荐意愿更强。</div>
+        <div class="check-item"><strong>什么产品最好卖</strong>看点击率、加购率、成交率、退货率和客户反馈。</div>
+        <div class="check-item"><strong>合适价格区间</strong>看客户是否觉得价格合理，是否需要折扣才能成交。</div>
+        <div class="check-item"><strong>获客成本是多少</strong>看一单需要多少内容、私信、广告费或社群触达。</div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">项目分工｜法国翡翠饰品项目</div></footer>
+</body>
+</html>

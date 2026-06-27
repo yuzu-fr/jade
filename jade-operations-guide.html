@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>法国翡翠饰品项目运营指南｜物流、税务与网店选择</title>
+  <style>
+    :root {
+      --jade: #0f6b4f;
+      --jade-dark: #0b3d31;
+      --mint: #dbece4;
+      --gold: #b58b45;
+      --ink: #1d2422;
+      --muted: #66736f;
+      --line: #dfe6e2;
+      --paper: #fbfaf6;
+      --white: #ffffff;
+      --alert: #8a5a00;
+      --alert-bg: #fff6dc;
+      --danger: #8d2c2c;
+      --danger-bg: #fff0ef;
+      --shadow: 0 18px 45px rgba(16, 38, 31, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    a { color: var(--jade); }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 8;
+      background: rgba(251, 250, 246, 0.96);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      width: min(1180px, calc(100% - 28px));
+      margin: 0 auto;
+      min-height: 48px;
+      padding: 8px 0;
+    }
+
+    .topbar a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 6px 10px;
+      border: 1px solid #cbdad4;
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--jade-dark);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .topbar-title {
+      overflow: hidden;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: right;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .hero {
+      min-height: 48vh;
+      display: grid;
+      align-items: end;
+      background:
+        linear-gradient(90deg, rgba(8, 34, 28, 0.9) 0%, rgba(8, 34, 28, 0.76) 45%, rgba(8, 34, 28, 0.28) 100%),
+        url("assets/jade-hero.png") center right / cover no-repeat;
+      color: var(--white);
+    }
+
+    .hero-inner,
+    .nav-inner,
+    main,
+    .footer-inner {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .hero-inner { padding: 72px 0 40px; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 20px;
+      color: #e7d19a;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 2px;
+      background: #e7d19a;
+    }
+
+    h1 {
+      max-width: 880px;
+      margin: 0;
+      font-size: clamp(34px, 9vw, 64px);
+      line-height: 1.05;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .hero-subtitle {
+      max-width: 740px;
+      margin: 16px 0 0;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: clamp(17px, 4.4vw, 22px);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 6px 13px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      color: rgba(255, 255, 255, 0.94);
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    nav {
+      position: sticky;
+      top: 48px;
+      z-index: 5;
+      background: rgba(251, 250, 246, 0.98);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 8px 22px rgba(16, 38, 31, 0.06);
+    }
+
+    .nav-inner {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 0;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .nav-inner::-webkit-scrollbar { display: none; }
+
+    .nav-inner a {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 6px 12px;
+      border: 1px solid #d7e2dd;
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--jade-dark);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    main { padding: 54px 0 70px; }
+
+    section {
+      padding: 34px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    section:last-child { border-bottom: 0; }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(220px, 0.35fr) 1fr;
+      gap: 42px;
+      align-items: start;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      margin: 0;
+      color: var(--jade-dark);
+      font-size: clamp(26px, 3.2vw, 40px);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 0 0 14px;
+      color: var(--jade-dark);
+      font-size: 21px;
+      line-height: 1.3;
+    }
+
+    p { margin: 0 0 14px; }
+    .lead { color: #31413c; font-size: 18px; }
+    .muted { color: var(--muted); }
+
+    .grid { display: grid; gap: 18px; }
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+      padding: 22px;
+    }
+
+    .card.compact { padding: 18px; }
+
+    .number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      margin-bottom: 14px;
+      border-radius: 50%;
+      background: var(--mint);
+      color: var(--jade-dark);
+      font-weight: 800;
+    }
+
+    .info-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .info-card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+      padding: 18px;
+    }
+
+    .info-label {
+      display: inline-flex;
+      margin-bottom: 10px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--mint);
+      color: var(--jade-dark);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .info-card h3 {
+      margin-bottom: 10px;
+    }
+
+    .info-pair {
+      display: grid;
+      gap: 4px;
+      margin-top: 12px;
+    }
+
+    .info-pair strong {
+      color: var(--jade-dark);
+      font-size: 14px;
+    }
+
+    .info-pair span {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .callout {
+      border-left: 5px solid var(--jade);
+      background: #eff7f3;
+      padding: 18px 20px;
+      margin: 20px 0;
+    }
+
+    .warning { border-left-color: var(--alert); background: var(--alert-bg); }
+    .danger { border-left-color: var(--danger); background: var(--danger-bg); }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+    }
+
+    table {
+      width: 100%;
+      min-width: 760px;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 14px 16px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+
+    th {
+      color: var(--jade-dark);
+      background: #eef5f1;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    tr:last-child td { border-bottom: 0; }
+
+    ul { margin: 10px 0 0; padding-left: 21px; }
+    li { margin: 7px 0; }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .tag {
+      border: 1px solid #cbdad4;
+      border-radius: 999px;
+      background: var(--white);
+      padding: 7px 12px;
+      color: var(--jade-dark);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .quote {
+      margin: 0;
+      padding: 26px;
+      border-radius: 8px;
+      background: var(--jade-dark);
+      color: var(--white);
+      font-size: clamp(22px, 3vw, 32px);
+      line-height: 1.25;
+      font-weight: 800;
+    }
+
+    .source-list { font-size: 14px; color: var(--muted); }
+
+    footer {
+      background: var(--jade-dark);
+      color: var(--white);
+      padding: 28px 0;
+    }
+
+    footer p {
+      color: rgba(255, 255, 255, 0.8);
+      margin: 0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .hero { min-height: 44vh; }
+      .section-head,
+      .grid.two,
+      .grid.three,
+      .grid.four { grid-template-columns: 1fr; }
+
+      .hero-inner,
+      .nav-inner,
+      main,
+      .footer-inner { width: min(100% - 28px, 1180px); }
+
+      .topbar-inner { width: min(100% - 28px, 1180px); }
+
+      .topbar-title { max-width: 54vw; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html">返回项目主页</a>
+      <div class="topbar-title">运营指南</div>
+    </div>
+  </div>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">France Operations Guide</p>
+      <h1>法国翡翠饰品项目运营指南</h1>
+      <p class="hero-subtitle">物流、税务、合规、开网店与店铺选择：从小库存测试到月销100单以内的启动方案。</p>
+      <div class="hero-meta">
+        <span class="pill">更新日期：2026年6月</span>
+        <span class="pill">适用阶段：项目启动期</span>
+        <span class="pill">建议路径：Shopify + 小库存 + 手工发货</span>
+        <span class="pill"><a href="jade-market-report.html" style="color:#fff">返回市场报告</a></span>
+      </div>
+    </div>
+  </header>
+
+  <nav aria-label="运营指南目录">
+    <div class="nav-inner">
+      <a href="#summary">启动结论</a>
+      <a href="#roadmap-tax">阶段与税务</a>
+      <a href="#shop">店铺选择</a>
+      <a href="#logistics">物流方案</a>
+      <a href="#shipping-fee">运费策略</a>
+      <a href="#product">产品与库存</a>
+      <a href="#returns">退换货</a>
+      <a href="#compliance">合规注意</a>
+      <a href="#sources">来源</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="summary">
+      <div class="section-head">
+        <h2>启动结论</h2>
+        <div>
+          <p class="lead">项目开始阶段建议把重点放在“低成本验证”：Shopify搭建好、少量产品测试、手工处理订单、做到稳定营业额后再考虑复杂税务结构和物流自动化。</p>
+          <div class="callout">
+            <strong>推荐打法：</strong>先用玉髓和翡翠入门款测试法国客户/华人客户反应；月订单低于100单时，不做仓储自动化，不囤过多尺寸，不上高端库存。
+          </div>
+        </div>
+      </div>
+      <div class="grid four">
+        <article class="card">
+          <span class="number">1</span>
+          <h3>开店</h3>
+          <p>优先搭建Shopify，完成产品页、支付、运费、退换货和法语/中文说明。</p>
+        </article>
+        <article class="card">
+          <span class="number">2</span>
+          <h3>测试</h3>
+          <p>先测玉髓类首饰、翡翠小件，不急着囤高价货。</p>
+        </article>
+        <article class="card">
+          <span class="number">3</span>
+          <h3>发货</h3>
+          <p>月订单少于100单时，手工打印标签、发票、邮局/取件点发货即可。</p>
+        </article>
+        <article class="card">
+          <span class="number">4</span>
+          <h3>升级</h3>
+          <p>营业额和复购稳定后，再考虑公司形式、TVA、仓储系统和更多平台。</p>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="roadmap-tax">
+      <div class="section-head">
+        <h2>阶段计划与税务节点</h2>
+        <div>
+          <p class="lead">把复杂事情后置。启动期先验证产品、价格、页面转化和物流体验；税务上按实际营业额申报，保留订单、发票、进货和物流记录。</p>
+          <div class="warning callout">
+            <strong>税务重点：</strong>“免收增值税”不等于“不用缴税”。低营业额阶段可能享受TVA franchise en base，但仍要申报营业额，并根据身份缴纳社会分摊金和所得税。
+          </div>
+        </div>
+      </div>
+
+      <div class="info-list">
+        <article class="info-card">
+          <span class="info-label">阶段 1</span>
+          <h3>0-10,000欧营业额：验证产品</h3>
+          <div class="info-pair">
+            <strong>业务目标</strong>
+            <span>Shopify上线，小库存测试，确认产品反馈、价格区间、页面转化和基础物流体验。</span>
+          </div>
+          <div class="info-pair">
+            <strong>税务处理</strong>
+            <span>不是免税；仍建议按实际营业额申报。不要为了“省手续”不开发票、不记账。</span>
+          </div>
+          <div class="info-pair">
+            <strong>记录重点</strong>
+            <span>保存订单、发票、进货记录、物流凭证和平台收款记录。</span>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <span class="info-label">阶段 2</span>
+          <h3>10,000-35,000欧营业额：优化复购</h3>
+          <div class="info-pair">
+            <strong>业务目标</strong>
+            <span>完善法语页面、客户评价、包装体验、邮件营销、退换货流程和复购机制。</span>
+          </div>
+          <div class="info-pair">
+            <strong>税务处理</strong>
+            <span>继续按营业额申报。买卖商品类微型企业常见社会分摊金约12.3%营业额，另有所得税处理；启动期可按约12%-15%起做粗略预算。</span>
+          </div>
+          <div class="info-pair">
+            <strong>记录重点</strong>
+            <span>开始按月整理营业额、采购成本、物流成本、广告/平台费用和退货记录。</span>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <span class="info-label">阶段 3</span>
+          <h3>接近40,000欧营业额：做公司化预评估</h3>
+          <div class="info-pair">
+            <strong>这个节点的意义</strong>
+            <span>40,000欧不是法国TVA法定门槛，而是项目内部管理节点。到这个阶段，说明订单和收入已经有一定稳定性，应该开始判断当前微型企业模式是否还适合继续扩大。</span>
+          </div>
+          <div class="info-pair">
+            <strong>重点检查</strong>
+            <span>检查采购、包装、广告、物流、退货和平台费用是否明显增加；如果成本占比变高，微型企业按营业额缴费、不能按实际成本抵扣的缺点会变明显。</span>
+          </div>
+          <div class="info-pair">
+            <strong>此阶段要做</strong>
+            <span>先不用马上转公司，但要请会计师预评估：是否继续微型企业、是否切换实际税制、是否准备公司形式、成本票和进项TVA未来是否有抵扣价值。</span>
+          </div>
+          <div class="info-pair">
+            <strong>和TVA门槛的关系</strong>
+            <span>TVA法定门槛仍按2026年商品销售口径：基础门槛85,000欧，容忍门槛93,500欧。接近40,000欧只是提前准备，不代表已经需要收TVA。</span>
+          </div>
+          <div class="info-pair">
+            <strong>需要准备的资料</strong>
+            <span>整理营业额、采购票据、广告费、物流费、包装费、退货记录、库存记录和平台收款记录，方便会计师判断下一阶段结构。</span>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="danger callout">
+        <strong>启动期</strong>先不围绕税务做复杂设计。先把订单、发票、进货记录、物流凭证和平台收款记录保存完整；做到稳定营业额后再让会计师确认是否转公司、是否进入TVA、是否需要进口申报优化。
+      </div>
+    </section>
+
+    <section id="shop">
+      <div class="section-head">
+        <h2>店铺选择</h2>
+        <div>
+          <p class="lead">启动阶段选择Shopify作为主站，原因不是最低成本，而是系统完整、国际化成熟、支付和物流插件丰富，适合先测试法国与华人客户。</p>
+        </div>
+      </div>
+
+      <div class="grid two">
+        <article class="card">
+          <h3>为什么选Shopify</h3>
+          <ul>
+            <li>无需自己开发完整电商系统，产品、库存、订单、优惠券、邮件、支付都比较成熟。</li>
+            <li>支持多国家、多货币、多语言和Shopify Markets，适合未来从法国扩展到欧盟。</li>
+            <li>适合先做独立品牌，不完全依赖平台流量和平台规则。</li>
+            <li>2026年官方价格页显示Basic月付为39美元/月，年付折算为29美元/月；实际法国收费、税费和汇率以开通时后台显示为准。</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>其他平台定位</h3>
+          <ul>
+            <li>Etsy：适合手作、礼品、设计款，但平台竞争和费用需要单独核算。</li>
+            <li>Amazon/Joybuy：适合测试低价流量，但价格竞争重，容易拉低品牌感。</li>
+            <li>微信/小红书私域：适合华人客户成交和复购，但不适合作为唯一对外店铺。</li>
+            <li>WooCommerce：自由度高，但维护、插件和支付配置更麻烦，不建议第一阶段优先。</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="callout">
+        <strong>推荐组合：</strong>Shopify作为正式交易主站；Instagram/TikTok触达法国客户；微信/小红书服务华人客户；平台店只作为流量测试，不做品牌主阵地。
+      </div>
+    </section>
+
+    <section id="logistics">
+      <div class="section-head">
+        <h2>物流方案</h2>
+        <div>
+          <p class="lead">月订单少于100单时，不上仓储自动化。手工打印标签、发票，使用La Poste、Lettre suivie、Colissimo或Mondial Relay即可。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>物流方式</th>
+              <th>适合产品</th>
+              <th>2026参考成本</th>
+              <th>注意事项</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lettre verte suivie</td>
+              <td>小耳钉、轻薄手链、小吊坠，包装厚度需控制。</td>
+              <td>法国境内20g约2.02欧，100g约3.60欧，250g约5.74欧。</td>
+              <td>适合低客单价小件，有追踪但保护性有限，必须使用防压包装。</td>
+            </tr>
+            <tr>
+              <td>Lettre Services Plus</td>
+              <td>稍重要的小件饰品。</td>
+              <td>法国境内20g约3.47欧，100g约4.57欧，250g约5.78欧。</td>
+              <td>比普通跟踪信更完整，适合需要通知和基础补偿的订单。</td>
+            </tr>
+            <tr>
+              <td>Colissimo</td>
+              <td>礼盒、易碎件、客单价较高的翡翠小件。</td>
+              <td>法国境内250g宅配约5.49欧，取件点约4.79欧；500g宅配约7.59欧，取件点约6.89欧。</td>
+              <td>更适合礼盒和需要较好保护的订单；高价件可考虑签收和保险。</td>
+            </tr>
+            <tr>
+              <td>Mondial Relay</td>
+              <td>价格敏感客户、非急件。</td>
+              <td>价格通常低于宅配，具体以官网和Shopify插件报价为准。</td>
+              <td>取件点模式适合低价包裹，但速度和体验不如宅配稳定。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="warning callout">
+        <strong>物流成本：</strong>启动期可按“轻小件跟踪信约2-6欧，Colissimo小包裹约5-8欧起”做预算；礼盒、保险、签收和更高保护包装会进一步增加成本。
+      </div>
+    </section>
+
+    <section id="shipping-fee">
+      <div class="section-head">
+        <h2>运费策略</h2>
+        <div>
+          <p class="lead">低客单价商品不盲目包邮，否则物流成本会吞掉毛利。设置清晰的包邮门槛，引导客户凑单。</p>
+        </div>
+      </div>
+      <div class="grid three">
+        <article class="card">
+          <h3>客单价 &lt; 25欧</h3>
+          <p><strong>收运费</strong></p>
+          <p>建议显示：Livraison suivie 3.90欧起。低价玉髓耳饰、手链不建议单件包邮。</p>
+        </article>
+        <article class="card">
+          <h3>客单价 ≥ 35欧</h3>
+          <p><strong>可包邮</strong></p>
+          <p>用“满35欧包邮”鼓励客户购买两件或升级到礼盒款。</p>
+        </article>
+        <article class="card">
+          <h3>客单价 ≥ 100欧</h3>
+          <p><strong>升级物流</strong></p>
+          <p>建议使用Colissimo、签收、加固包装；高价翡翠另行确认保险和售后边界。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="product">
+      <div class="section-head">
+        <h2>产品与库存</h2>
+        <div>
+          <p class="lead">启动阶段不建议各尺寸都囤。翡翠非标、尺寸敏感、退换风险高，先做标准化程度高的小件，再逐步扩展。</p>
+        </div>
+      </div>
+
+      <div class="grid two">
+        <article class="card">
+          <h3>第一阶段建议囤货</h3>
+          <ul>
+            <li>玉髓、小型翡翠、可与玉髓叠带的其他材质首饰： 20-150欧区间，用于测试低价流量。</li>
+            <li>翡翠：100-500欧区间，用于承接翡翠兴趣客户。</li>
+            <li>耳钉、项链这类尺寸标准化产品优先，减少因尺寸不合导致的退换货。</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>第一阶段少做或不做</h3>
+          <ul>
+            <li>翡翠手镯：尺寸复杂、易碎、退换货风险高。</li>
+            <li>高端款：项目开始阶段不考虑，不作为首期备货重点。</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="callout">
+        <strong>关于手镯：</strong>启动期可将100-500欧区间的翡翠手镯作为少量观察品类。由于尺寸复杂、易碎、款式选择有限，只做少量样品或预约制，不做主推库存。
+      </div>
+    </section>
+
+    <section id="returns">
+      <div class="section-head">
+        <h2>退换货与运损</h2>
+        <div>
+          <p class="lead">法国线上销售通常涉及14天撤回权。翡翠和玉髓易碎，退换货条款必须提前写清楚，尤其是退回包装、运损责任和高价商品验收。</p>
+        </div>
+      </div>
+
+      <div class="grid two">
+        <article class="card">
+          <h3>退货规则建议</h3>
+          <ul>
+            <li>网页必须写清14天撤回权、退货方式、退款时间和退货费用承担方。</li>
+            <li>退回商品必须保持未佩戴、无损坏、原包装完整。</li>
+            <li>耳环等贴身商品要结合卫生原因谨慎设计退换货规则，必要时咨询专业人士。</li>
+            <li>定制款、刻字款、按客户尺寸定做款通常可在特定条件下排除撤回权，但必须事先清楚说明。</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>运损控制</h3>
+          <ul>
+            <li>发货前拍摄产品、包装、封箱和快递单照片。</li>
+            <li>翡翠件使用硬盒、气泡袋、防压外盒，避免只用软信封。</li>
+            <li>高客单价商品使用追踪、签收和保险。</li>
+            <li>退回时要求客户使用同等保护包装和可追踪物流。</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="compliance">
+      <div class="section-head">
+        <h2>合规注意</h2>
+        <div>
+          <p class="lead">饰品直接接触皮肤，材料安全必须前置。品牌信任不仅来自“天然A货”，也来自金属配件和页面描述的合规。</p>
+        </div>
+      </div>
+
+      <div class="grid two">
+        <article class="card">
+          <h3>材料安全</h3>
+          <p>耳环、项链、戒指、手链等直接或长期接触皮肤的饰品，需要确认：</p>
+          <ul>
+            <li>Nickel free / 无镍或符合镍释放限制</li>
+            <li>Lead free / 无铅或符合铅含量限制</li>
+            <li>Cadmium free / 无镉或符合镉含量限制</li>
+          </ul>
+          <p class="muted">需要符合欧盟REACH相关限制，不要随意承诺绝对零镍、零铅、零镉。</p>
+        </article>
+        <article class="card">
+          <h3>商品描述</h3>
+          <ul>
+            <li>玉髓必须写“玉髓”，不得混称翡翠。</li>
+            <li>翡翠需说明是否A货、是否有证书、证书机构和编号。</li>
+            <li>产品图尽量使用实拍图，避免Joybuy竞品出现的“质感差、图文不符”问题。</li>
+            <li>颜色、尺寸、天然纹理、轻微差异要提前写清。</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="sources">
+      <div class="section-head">
+        <h2>来源与说明</h2>
+        <div>
+          <p class="source-list">
+            参考来源：
+            <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F23267" target="_blank" rel="noreferrer">Service Public - Régime fiscal de la micro-entreprise</a>；
+            <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F21746" target="_blank" rel="noreferrer">Service Public - Franchise en base de TVA</a>；
+            <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F23455" target="_blank" rel="noreferrer">Service Public - E-commerce规则</a>；
+            <a href="https://www.laposte.fr/tarifs-postaux-courrier-lettres-timbres" target="_blank" rel="noreferrer">La Poste 2026 Lettre suivie价格</a>；
+            <a href="https://www.laposte.fr/tarifs-postaux-colis" target="_blank" rel="noreferrer">La Poste 2026 Colissimo价格</a>；
+            <a href="https://www.shopify.com/pricing" target="_blank" rel="noreferrer">Shopify官方价格页</a>；
+            <a href="https://echa.europa.eu/substances-restricted-under-reach" target="_blank" rel="noreferrer">ECHA REACH限制物质资料</a>。
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>法国翡翠饰品项目运营指南｜物流、税务与网店选择｜2026年6月</p>
+    </div>
+  </footer>
+</body>
+</html>

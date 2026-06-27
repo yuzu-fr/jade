@@ -1,0 +1,941 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>翡翠：来自东方的护身符｜法国市场调研报告</title>
+  <style>
+    :root {
+      --jade: #0f6b4f;
+      --jade-dark: #0b3d31;
+      --mint: #dbece4;
+      --gold: #b58b45;
+      --ink: #1d2422;
+      --muted: #66736f;
+      --line: #dfe6e2;
+      --paper: #fbfaf6;
+      --white: #ffffff;
+      --alert: #8a5a00;
+      --alert-bg: #fff6dc;
+      --danger: #8d2c2c;
+      --danger-bg: #fff0ef;
+      --shadow: 0 18px 45px rgba(16, 38, 31, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    a { color: var(--jade); }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 8;
+      background: rgba(251, 250, 246, 0.96);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      width: min(1180px, calc(100% - 28px));
+      margin: 0 auto;
+      min-height: 48px;
+      padding: 8px 0;
+    }
+
+    .topbar a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 6px 10px;
+      border: 1px solid #cbdad4;
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--jade-dark);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .topbar-title {
+      overflow: hidden;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: right;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .hero {
+      min-height: 48vh;
+      display: grid;
+      align-items: end;
+      background:
+        linear-gradient(90deg, rgba(8, 34, 28, 0.88) 0%, rgba(8, 34, 28, 0.7) 36%, rgba(8, 34, 28, 0.18) 72%),
+        url("assets/jade-hero.png") center right / cover no-repeat;
+      color: var(--white);
+      position: relative;
+    }
+
+    .hero-inner,
+    .nav-inner,
+    main,
+    .footer-inner {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .hero-inner { padding: 72px 0 40px; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 20px;
+      color: #e7d19a;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 2px;
+      background: #e7d19a;
+    }
+
+    h1 {
+      max-width: 820px;
+      margin: 0;
+      font-size: clamp(34px, 9vw, 64px);
+      line-height: 1.04;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .hero-subtitle {
+      max-width: 660px;
+      margin: 16px 0 0;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: clamp(17px, 4.4vw, 22px);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 6px 13px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      color: rgba(255, 255, 255, 0.94);
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    nav {
+      position: sticky;
+      top: 48px;
+      z-index: 5;
+      background: rgba(251, 250, 246, 0.98);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 8px 22px rgba(16, 38, 31, 0.06);
+    }
+
+    .nav-inner {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 0;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .nav-inner::-webkit-scrollbar { display: none; }
+
+    .nav-inner a {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 6px 12px;
+      border: 1px solid #d7e2dd;
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--jade-dark);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    main {
+      padding: 54px 0 70px;
+    }
+
+    section {
+      padding: 34px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    section:last-child { border-bottom: 0; }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(220px, 0.35fr) 1fr;
+      gap: 42px;
+      align-items: start;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      margin: 0;
+      color: var(--jade-dark);
+      font-size: clamp(26px, 3.2vw, 40px);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 0 0 14px;
+      color: var(--jade-dark);
+      font-size: 21px;
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 0 0 14px;
+      color: var(--ink);
+    }
+
+    .lead {
+      color: #31413c;
+      font-size: 18px;
+    }
+
+    .muted { color: var(--muted); }
+
+    .grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+      padding: 22px;
+    }
+
+    .card.compact { padding: 18px; }
+
+    .number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      margin-bottom: 14px;
+      border-radius: 50%;
+      background: var(--mint);
+      color: var(--jade-dark);
+      font-weight: 800;
+    }
+
+    .callout {
+      border-left: 5px solid var(--jade);
+      background: #eff7f3;
+      padding: 18px 20px;
+      margin: 20px 0;
+    }
+
+    .warning {
+      border-left-color: var(--alert);
+      background: var(--alert-bg);
+    }
+
+    .danger {
+      border-left-color: var(--danger);
+      background: var(--danger-bg);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+    }
+
+    table {
+      width: 100%;
+      min-width: 720px;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 14px 16px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+
+    th {
+      color: var(--jade-dark);
+      background: #eef5f1;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    tr:last-child td { border-bottom: 0; }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .tag {
+      border: 1px solid #cbdad4;
+      border-radius: 999px;
+      background: var(--white);
+      padding: 7px 12px;
+      color: var(--jade-dark);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 21px;
+    }
+
+    li { margin: 7px 0; }
+
+    .quote {
+      margin: 0;
+      padding: 26px;
+      border-radius: 8px;
+      background: var(--jade-dark);
+      color: var(--white);
+      font-size: clamp(22px, 3vw, 34px);
+      line-height: 1.25;
+      font-weight: 800;
+    }
+
+    .source-list {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    footer {
+      background: var(--jade-dark);
+      color: var(--white);
+      padding: 28px 0;
+    }
+
+    footer p {
+      color: rgba(255, 255, 255, 0.8);
+      margin: 0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .hero { min-height: 44vh; }
+      .section-head,
+      .grid.two,
+      .grid.three,
+      .grid.four {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-inner,
+      .nav-inner,
+      main,
+      .footer-inner {
+        width: min(100% - 28px, 1180px);
+      }
+
+      .topbar-inner {
+        width: min(100% - 28px, 1180px);
+      }
+
+      .topbar-title {
+        max-width: 54vw;
+      }
+    }
+
+    @media print {
+      nav { display: none; }
+      .hero {
+        min-height: auto;
+        color: var(--ink);
+        background: var(--paper);
+      }
+      .hero-inner { padding: 36px 0; }
+      .hero-subtitle,
+      .pill { color: var(--ink); }
+      .pill { border-color: var(--line); }
+      .card { box-shadow: none; }
+      a { color: var(--ink); text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html">返回项目主页</a>
+      <div class="topbar-title">市场报告</div>
+    </div>
+  </div>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">France Jade Market Report</p>
+      <h1>翡翠：来自东方的护身符</h1>
+      <p class="hero-subtitle">法国市场调研报告：法国客户与中国/华人客户的定位、价格、渠道、合规与销售策略。</p>
+      <div class="hero-meta">
+        <span class="pill">更新日期：2026年6月</span>
+        <span class="pill">市场：法国</span>
+        <span class="pill">品类：翡翠珠宝</span>
+        <span class="pill">核心：信任 + 设计 + 证书</span>
+        <span class="pill"><a href="jade-operations-guide.html" style="color:#fff">查看运营指南</a></span>
+      </div>
+    </div>
+  </header>
+
+  <nav aria-label="报告目录">
+    <div class="nav-inner">
+      <a href="#summary">核心结论</a>
+      <a href="#current-market">当前市场</a>
+      <a href="#positioning">市场定位</a>
+      <a href="#france">法国客户</a>
+      <a href="#china">中国/华人客户</a>
+      <a href="#price">价格策略</a>
+      <a href="#compliance">合规注意</a>
+      <a href="#channel">渠道销售</a>
+      <a href="#swot">SWOT</a>
+      <a href="#sources">数据来源</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="summary">
+      <div class="section-head">
+        <h2>核心结论</h2>
+        <div>
+          <p class="lead">法国翡翠市场不是大众珠宝市场，而是一个依赖文化认知、审美包装、证书背书和本地售后的细分市场。</p>
+          <div class="callout">
+            <strong>进入法国市场的关键不是大量铺货，而是解决五个问题：</strong>真假、证书、价格透明、法国本地售后、饰品材料合规。
+          </div>
+        </div>
+      </div>
+      <div class="grid three">
+        <article class="card">
+          <span class="number">1</span>
+          <h3>主力市场仍是华人圈层</h3>
+          <p>主力客群包括法国华人、华裔、留学生、中国游客，以及少量亚洲文化爱好者。法国本地大众消费者对翡翠认知有限。</p>
+        </article>
+        <article class="card">
+          <span class="number">2</span>
+          <h3>法国客户买设计和故事</h3>
+          <p>法国客户更容易被“天然绿色宝石、东方护身符、法式日常佩戴”打动，而不是传统的种水术语。</p>
+        </article>
+        <article class="card">
+          <span class="number">3</span>
+          <h3>中国客户买品质和信任</h3>
+          <p>中国/华人客户更关注A货、种水色工、证书、货源、行情和售后，成交前的信任建设更重要。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="current-market">
+      <div class="section-head">
+        <h2>当前法国翡翠市场研究</h2>
+        <div>
+          <p class="lead">截至2026年，法国翡翠市场仍处在“小众认知、低供给、强信任门槛”的阶段。法国整体珠宝消费成熟，但翡翠尚未成为法国本地消费者的主流珠宝品类。</p>
+          <div class="callout">
+            <strong>市场判断：</strong>法国有珠宝消费能力和高级珠宝审美基础，但翡翠在法国不是“自然需求品类”，需要通过东方护身符故事、法式设计、证书化和本地售后来教育市场。
+          </div>
+        </div>
+      </div>
+
+      <div class="grid three">
+        <article class="card">
+          <span class="number">1</span>
+          <h3>市场阶段：早期细分市场</h3>
+          <p>法国本地消费者熟悉钻石、黄金、珍珠、彩宝和高级珠宝品牌，但对翡翠的认知有限。翡翠在法国更多以东方文化、旅行记忆、亚洲审美、护身符概念出现，而不是标准化大众珠宝品类。</p>
+        </article>
+        <article class="card">
+          <span class="number">2</span>
+          <h3>供给结构：专业卖家少</h3>
+          <p>法国市场缺少大量专业翡翠零售商。主要供给来自华人私域卖家、亚洲货源商、少数东方文化珠宝品牌、定制珠宝工作室和高端私人客户渠道。</p>
+        </article>
+        <article class="card">
+          <span class="number">3</span>
+          <h3>成交逻辑：信任先于流量</h3>
+          <p>翡翠是非标品，价格差异大，真假和处理方式难以被普通消费者判断。市场进入的核心不是广告曝光，而是建立证书、检测、实拍、售后和口碑体系。</p>
+        </article>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table>
+          <thead>
+            <tr>
+              <th>研究维度</th>
+              <th>当前法国市场情况</th>
+              <th>对翡翠品牌的启示</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>需求基础</td>
+              <td>法国珠宝消费成熟，但翡翠认知不足；需求主要来自华人圈层和亚洲文化兴趣人群。</td>
+              <td>不能按大众珠宝打法铺货，应先做小众高信任市场。</td>
+            </tr>
+            <tr>
+              <td>竞争环境</td>
+              <td>法国本土强势品类是黄金、钻石、珍珠、彩宝和高级珠宝；翡翠专业竞争较少，但替代品很多。</td>
+              <td>翡翠要避免只拼价格，应强调文化差异、稀缺性和设计感。</td>
+            </tr>
+            <tr>
+              <td>高端趋势</td>
+              <td>2024-2025年奢侈品整体放缓，但珠宝业务相对有韧性；Richemont旗下Cartier、Van Cleef & Arpels等珠宝业务表现强于腕表。</td>
+              <td>高端消费者仍愿意为“品牌、稀缺、可传承”买单，翡翠高端线适合预约制和私享会。</td>
+            </tr>
+            <tr>
+              <td>东方文化珠宝</td>
+              <td>巴黎已有结合中国文化与法国高级珠宝语境的品牌案例，如Serendipity Jewellery，说明“中式文化 + 巴黎设计”可被高端客户理解。</td>
+              <td>翡翠品牌可借鉴“东方故事 + 法式镶嵌 + 私人定制”的表达，而不是传统玉石店形象。</td>
+            </tr>
+            <tr>
+              <td>信任痛点</td>
+              <td>国际高端珠宝界也在强调翡翠检测和认证，原因是翡翠假货、酸洗、注胶、染色问题普遍存在。</td>
+              <td>证书、检测、编号、售后说明应成为品牌核心资产，而不是附加说明。</td>
+            </tr>
+            <tr>
+              <td>低价电商竞品</td>
+              <td>根据2026年6月25日Joybuy法国站截图观察，VoxorAI玉髓耳饰售价约€16.79，白金色款显示评分3.0、2条评论、已售20+；翡翠色款显示评分3.0、2条评论、已售30+。</td>
+              <td>低价玉髓有引流需求，但评分偏低说明不能只靠低价。入门款必须强化实物质感、实拍图、材质标注和售后承诺。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="danger callout" style="margin-top:18px">
+        <strong>Joybuy竞品差评启示：</strong>用户提供的截图和客户交流反馈显示，该类低价玉髓饰品存在“质感差、图文不符”的吐槽，且2条评论均为低分评价。报告中应把玉髓定位为引流款，而不是品牌核心利润款；首批选品必须避免图片过度美化、实物廉价感强、材质描述含糊。
+      </div>
+
+      <div class="grid two" style="margin-top:18px">
+        <article class="card compact">
+          <h3>当前市场机会</h3>
+          <ul>
+            <li>法国消费者正在接受更有故事、更个性化的小众珠宝。</li>
+            <li>华人客户在法国本地购买翡翠时，更看重可信卖家和售后便利。</li>
+            <li>翡翠 + 18K金 + 法式简洁镶嵌，有机会连接法国客户和年轻华裔。</li>
+            <li>“来自东方的护身符”比单纯“玉石饰品”更容易被法国客户理解。</li>
+          </ul>
+        </article>
+        <article class="card compact">
+          <h3>当前市场限制</h3>
+          <ul>
+            <li>缺少公开权威的法国翡翠市场规模数据，不能夸大市场容量。</li>
+            <li>法国客户需要较长教育周期，短期转化低于华人客户。</li>
+            <li>中国直播和跨境卖家会造成价格比较压力。</li>
+            <li>法国销售需额外关注REACH材料限制、发票、VAT和消费者保护。</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="warning callout">
+        <strong>可写入商业计划的结论：</strong>法国翡翠市场目前不是规模化红海，而是“供给少、认知低、信任门槛高”的小众机会。最适合的进入方式是先服务华人和华裔高意向客户，再用法式设计款逐步打开法国本地消费者。
+      </div>
+    </section>
+
+
+    <section id="positioning">
+      <div class="section-head">
+        <h2>市场定位</h2>
+        <div>
+          <p class="quote">翡翠不是普通绿色宝石，而是来自东方的护身符。</p>
+        </div>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>面向法国客户</h3>
+          <p>定位为“来自东方的天然护身符珠宝，结合东方文化与法式日常佩戴美学”。</p>
+          <div class="tag-list">
+            <span class="tag">设计感</span>
+            <span class="tag">天然宝石</span>
+            <span class="tag">东方故事</span>
+            <span class="tag">法语说明</span>
+            <span class="tag">日常佩戴</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>面向中国/华人客户</h3>
+          <p>定位为“法国本地可信赖的天然A货翡翠珠宝服务商，提供证书、透明定价和本地售后”。</p>
+          <div class="tag-list">
+            <span class="tag">天然A货</span>
+            <span class="tag">证书可信</span>
+            <span class="tag">种水品质</span>
+            <span class="tag">价格透明</span>
+            <span class="tag">本地售后</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="france">
+      <div class="section-head">
+        <h2>法国客户市场</h2>
+        <div>
+          <p class="lead">法国客户对翡翠认知较低，通常不会用“种、水、色、工、瑕”判断价值。他们更容易把翡翠理解为绿色天然宝石、东方文化珠宝或设计饰品。</p>
+          <p class="muted">不建议对法国客户主推观音、佛公、龙凤等强中国文化符号，除非客户明确喜欢亚洲宗教或传统文化。</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>客群</th>
+              <th>需求特点</th>
+              <th>适合产品</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>法国中高收入女性</td>
+              <td>喜欢独特、天然、有设计感的珠宝</td>
+              <td>翡翠蛋面戒指、18K金镶嵌吊坠、耳钉</td>
+            </tr>
+            <tr>
+              <td>亚洲文化爱好者</td>
+              <td>对东方寓意、禅意、护身符感兴趣</td>
+              <td>平安扣、葫芦、竹节、如意</td>
+            </tr>
+            <tr>
+              <td>珠宝收藏者</td>
+              <td>关注稀缺性、天然性、证书</td>
+              <td>高品质蛋面、精品挂件</td>
+            </tr>
+            <tr>
+              <td>礼品客户</td>
+              <td>想买有故事、有文化的礼物</td>
+              <td>小件吊坠、手链、法式包装礼盒</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid two" style="margin-top:18px">
+        <article class="card compact">
+          <h3>适合主推</h3>
+          <ul>
+            <li>简约翡翠戒指、耳钉、锁骨链</li>
+            <li>翡翠 + 钻石/18K金设计款</li>
+            <li>小巧平安扣、葫芦、叶子</li>
+          </ul>
+        </article>
+        <article class="card compact">
+          <h3>销售话术</h3>
+          <ul>
+            <li>天然东方宝石</li>
+            <li>来自东方的护身符</li>
+            <li>独特设计，可日常佩戴</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="china">
+      <div class="section-head">
+        <h2>中国/华人客户市场</h2>
+        <div>
+          <p class="lead">中国/华人客户对翡翠已有文化认知，更重视真假、种水、颜色、寓意、保值、圈层面子。他们更容易接受翡翠价值，但也更挑剔。</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>客群</th>
+              <th>需求</th>
+              <th>价格敏感度</th>
+              <th>适合产品</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>第一代华人移民</td>
+              <td>保平安、送礼、传统寓意</td>
+              <td>中</td>
+              <td>平安扣、佛公、观音、手镯</td>
+            </tr>
+            <tr>
+              <td>华人女性客户</td>
+              <td>日常佩戴、面子、品质</td>
+              <td>中高</td>
+              <td>手镯、蛋面戒指、吊坠、耳钉</td>
+            </tr>
+            <tr>
+              <td>年轻华裔/留学生</td>
+              <td>设计感、小件、轻奢</td>
+              <td>高</td>
+              <td>小吊坠、手链、耳环、法式镶嵌款</td>
+            </tr>
+            <tr>
+              <td>高净值华人</td>
+              <td>收藏、稀缺、传承</td>
+              <td>低</td>
+              <td>高冰、玻璃种、阳绿、满绿、定制</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="comparison">
+      <div class="section-head">
+        <h2>两类客户差异</h2>
+        <div>
+          <p class="lead">同一件翡翠，对法国客户要讲设计、天然和故事；对中国客户要讲A货、种水和信任。</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>维度</th>
+              <th>法国客户</th>
+              <th>中国/华人客户</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>认知基础</td>
+              <td>低，需要教育</td>
+              <td>中高，更懂也更挑剔</td>
+            </tr>
+            <tr>
+              <td>购买动机</td>
+              <td>设计、独特、天然、文化故事</td>
+              <td>寓意、身份、送礼、保值</td>
+            </tr>
+            <tr>
+              <td>产品偏好</td>
+              <td>镶嵌款、小件、现代设计</td>
+              <td>手镯、挂件、蛋面、传统题材</td>
+            </tr>
+            <tr>
+              <td>信任重点</td>
+              <td>法语说明、品牌感、证书</td>
+              <td>A货证书、货源、价格透明</td>
+            </tr>
+            <tr>
+              <td>价格接受</td>
+              <td>看设计和品牌包装</td>
+              <td>看种水色工和行情</td>
+            </tr>
+            <tr>
+              <td>营销方式</td>
+              <td>Instagram、官网、线下展会</td>
+              <td>微信、小红书、熟人推荐</td>
+            </tr>
+            <tr>
+              <td>话术重点</td>
+              <td>“天然东方宝石”“独特设计”</td>
+              <td>“天然A货”“种水品质”“寓意保值”</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="price">
+      <div class="section-head">
+        <h2>产品与价格策略</h2>
+        <div>
+          <p class="lead">不建议一开始重仓高价手镯。更稳妥的打法是玉髓等引流款降低首次购买门槛，翡翠小件承接转化，中端盈利，高端建立品牌背书。</p>
+        </div>
+      </div>
+      <div class="grid four">
+        <article class="card">
+          <h3>引流款</h3>
+          <p><strong>€30-€150</strong></p>
+          <p>玉髓小吊坠、玉髓手链、耳钉、小平安扣、礼品款。</p>
+          <p class="muted">作用：降低试戴门槛、拉新、礼品、内容转化。Joybuy法国站约€16.79玉髓耳饰样本显示有销量但评分偏低，说明低价可以引流，但质感和图文一致性必须严格控制。必须清楚标注“玉髓”，不得混称为翡翠。</p>
+        </article>
+        <article class="card">
+          <h3>翡翠入门款</h3>
+          <p><strong>€100-€500</strong></p>
+          <p>翡翠平安扣、小葫芦、小佛公、小蛋面、小耳钉。</p>
+          <p class="muted">作用：承接对翡翠有兴趣的客户，建立A货和证书信任。</p>
+        </article>
+        <article class="card">
+          <h3>中端款</h3>
+          <p><strong>€500-€3,000</strong></p>
+          <p>冰糯种吊坠、镶嵌戒指、手链、品质耳饰。</p>
+          <p class="muted">作用：主要利润区。</p>
+        </article>
+        <article class="card">
+          <h3>高端款</h3>
+          <p><strong>€3,000-€20,000+</strong></p>
+          <p>手镯、高冰蛋面、收藏级挂件。</p>
+          <p class="muted">作用：预约制、私享会销售。项目开始阶段不考虑，不作为首期备货和销售重点；可作为后期品牌背书和高净值客户定制方向。</p>
+        </article>
+      </div>
+      <div class="callout" style="margin-top:18px">
+        <strong>定制款：</strong>翡翠 + 18K金 + 钻石/彩宝，法式简洁镶嵌，按件报价。作用是服务年轻华裔、法国审美人群和高净值客户。
+      </div>
+    </section>
+
+    <section id="compliance">
+      <div class="section-head">
+        <h2>合规与注意点</h2>
+        <div>
+          <p class="lead">法国和欧盟市场销售直接接触皮肤的饰品，必须特别关注材料安全与消费者保护。销售话术应以检测和合规为基础，不随意绝对化承诺。</p>
+        </div>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>金属配件安全</h3>
+          <p>耳环、项链、戒指、手链等直接或长期接触皮肤的饰品，需要确认：</p>
+          <ul>
+            <li>Nickel free / 无镍或符合镍释放限制</li>
+            <li>Lead free / 无铅或符合铅含量限制</li>
+            <li>Cadmium free / 无镉或符合镉含量限制</li>
+          </ul>
+          <div class="warning callout">
+            通过检测，符合欧盟REACH镍释放限制。不建议随意承诺绝对零镍。
+          </div>
+        </article>
+        <article class="card">
+          <h3>翡翠信任问题</h3>
+          <ul>
+            <li>是否天然A货</li>
+            <li>是否酸洗、注胶、染色</li>
+            <li>证书机构是否可信</li>
+            <li>证书语言是否适合法国客户和中国客户</li>
+            <li>高价商品退换和售后边界</li>
+            <li>发票、VAT、进口、消费者保护是否清楚</li>
+          </ul>
+        </article>
+      </div>
+      <div class="danger callout">
+        <strong>高价商品建议：</strong>成交前用书面形式确认天然性说明、证书编号、瑕疵说明、退换边界、售后范围和发票信息，减少争议。
+      </div>
+    </section>
+
+    <section id="channel">
+      <div class="section-head">
+        <h2>渠道与销售场景</h2>
+        <div>
+          <p class="lead">建议采用“内容教育 + 私域成交 + 线下体验”的组合，避免单纯依赖门店自然流量。</p>
+        </div>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>法国客户渠道</h3>
+          <p>Instagram、官网、精品市集、珠宝展、亚洲文化活动、概念店合作。</p>
+          <p class="muted">内容重点：天然宝石、护身符、东方寓意、法式日常佩戴。</p>
+        </article>
+        <article class="card">
+          <h3>中国/华人客户渠道</h3>
+          <p>微信、小红书、熟人推荐、巴黎线下看货、春节/中秋活动、私享会。</p>
+          <p class="muted">内容重点：A货证书、种水讲解、实拍视频、价格透明。</p>
+        </article>
+      </div>
+      <div class="tag-list">
+        <span class="tag">春节</span>
+        <span class="tag">中秋</span>
+        <span class="tag">母亲节</span>
+        <span class="tag">婚礼季</span>
+        <span class="tag">宝宝满月</span>
+        <span class="tag">乔迁礼</span>
+        <span class="tag">生日礼物</span>
+        <span class="tag">毕业礼物</span>
+      </div>
+    </section>
+
+    <section id="swot">
+      <div class="section-head">
+        <h2>SWOT分析</h2>
+        <div>
+          <p class="lead">法国翡翠市场机会明确，但不能按普通饰品市场打法进入。它更接近“高信任小众珠宝服务”。</p>
+        </div>
+      </div>
+      <div class="grid four">
+        <article class="card">
+          <h3>优势</h3>
+          <p>法国翡翠专业供给少，华人社群有文化基础，信任建立后复购和转介绍强。</p>
+        </article>
+        <article class="card">
+          <h3>劣势</h3>
+          <p>市场体量有限，教育成本高，翡翠非标品难标准化定价。</p>
+        </article>
+        <article class="card">
+          <h3>机会</h3>
+          <p>法式设计翡翠、年轻化小件、节日礼品、婚嫁赠礼、高端私享会。</p>
+        </article>
+        <article class="card">
+          <h3>威胁</h3>
+          <p>中国直播低价竞争、假货扰乱市场、客户回国购买、法国本地合规成本。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="sources">
+      <div class="section-head">
+        <h2>数据来源与使用说明</h2>
+        <div>
+          <p class="lead">本报告中“华人市场规模”采用谨慎口径：官方人口数据与社群估算分开呈现，避免把估算写成官方统计。</p>
+          <p>Joybuy法国站玉髓耳饰数据来自用户提供的2026年6月25日商品截图，仅作为低价电商竞品观察样本，不代表法国玉髓或翡翠市场整体销量。</p>
+          <p class="source-list">
+            参考来源：
+            <a href="https://en.wikipedia.org/wiki/Jadeite" target="_blank" rel="noreferrer">Jadeite翡翠矿物资料</a>；
+            <a href="https://www.lemonde.fr/economie/article/2025/05/17/grace-a-la-joaillerie-de-cartier-et-van-cleef-arpels-richemont-resiste-au-ralentissement-du-marche-du-luxe_6606539_3234.html" target="_blank" rel="noreferrer">Le Monde关于Richemont珠宝业务韧性的报道</a>；
+            <a href="https://fr.wikipedia.org/wiki/Serendipity_Jewellery" target="_blank" rel="noreferrer">Serendipity Jewellery资料</a>；
+            <a href="https://www.ft.com/content/c94b7ffa-d2dd-420e-87f1-2ad33aadef4e" target="_blank" rel="noreferrer">Financial Times关于高端翡翠认证的报道</a>；
+            <a href="https://echa.europa.eu/substances-restricted-under-reach" target="_blank" rel="noreferrer">ECHA REACH限制物质资料</a>；
+            <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02006R1907-20231201" target="_blank" rel="noreferrer">EUR-Lex REACH法规文本</a>。
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>翡翠：来自东方的护身符｜法国市场调研报告｜2026年6月</p>
+    </div>
+  </footer>
+</body>
+</html>
